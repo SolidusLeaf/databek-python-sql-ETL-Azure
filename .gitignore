@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Raw data (170 MB, 4,354 files) - download and extract the zip yourself
+mandat_uzbmb_uz_2025/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
